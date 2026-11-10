@@ -1,0 +1,138 @@
+{
+  "stage": 2,
+  "dataset_id": 46763,
+  "random_seed": 42,
+  "selected_model": "MLP (tuned: (64, 32), \u03b1=0.001, lr=0.01)",
+  "classifier_class": "MLPClassifier",
+  "classifier_params": {
+    "activation": "relu",
+    "alpha": 0.001,
+    "batch_size": 200,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": true,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.01,
+    "max_fun": 15000,
+    "max_iter": 500,
+    "momentum": 0.9,
+    "n_iter_no_change": 10,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 42,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "features": [
+    "Age",
+    "Height",
+    "Matches",
+    "Minutes/Match",
+    "Goals/Match",
+    "Assists/Match",
+    "Yellow Cards/Match",
+    "Red Cards/Match",
+    "Shots/Match",
+    "Pass Success Rate",
+    "Aerials Won"
+  ],
+  "target": "class",
+  "position_names": {
+    "0": "Defender",
+    "1": "Forward",
+    "2": "Goalkeeper",
+    "3": "Midfielder"
+  },
+  "position_order": [
+    "Defender",
+    "Forward",
+    "Goalkeeper",
+    "Midfielder"
+  ],
+  "preprocessing": {
+    "imputer_strategy": "median",
+    "imputer_medians": {
+      "Age": 25.0,
+      "Height": 183.0,
+      "Matches": 59.0,
+      "Minutes/Match": 64.2507829977629,
+      "Goals/Match": 0.037037037037037,
+      "Assists/Match": 0.0266469428007889,
+      "Yellow Cards/Match": 0.11650138667114901,
+      "Red Cards/Match": 0.0,
+      "Shots/Match": 0.6,
+      "Pass Success Rate": 79.0,
+      "Aerials Won": 0.6
+    },
+    "scaler_means": {
+      "Age": 25.130655586334257,
+      "Height": 182.88319482917822,
+      "Matches": 91.68790397045245,
+      "Minutes/Match": 59.929668020782465,
+      "Goals/Match": 0.06599376822892172,
+      "Assists/Match": 0.04596640971450146,
+      "Yellow Cards/Match": 0.12749739785713382,
+      "Red Cards/Match": 0.007325772713569647,
+      "Shots/Match": 0.6835641735918744,
+      "Pass Success Rate": 76.79690674053553,
+      "Aerials Won": 0.9471837488457989
+    },
+    "scaler_stds": {
+      "Age": 4.283254800347899,
+      "Height": 6.8621652054857005,
+      "Matches": 97.48953355069294,
+      "Minutes/Match": 22.858902411939386,
+      "Goals/Match": 0.08592759262422742,
+      "Assists/Match": 0.05817197335812905,
+      "Yellow Cards/Match": 0.1066256181948313,
+      "Red Cards/Match": 0.023901282130439645,
+      "Shots/Match": 0.5616288820841357,
+      "Pass Success Rate": 11.088761525421342,
+      "Aerials Won": 0.9085105516044998
+    },
+    "fitted_on": "training split only"
+  },
+  "validation_metrics": {
+    "macro_f1": 0.8839686281261283,
+    "accuracy": 0.8698060941828255,
+    "fit_time_s": 0.6387568999780342,
+    "predict_time_s": 0.005640100105665624,
+    "learned_parameters": 2980,
+    "stored_training_values": 0
+  },
+  "leader_on_validation": "MLP (tuned: (64, 32), \u03b1=0.001, lr=0.01)",
+  "tied_with_leader": [
+    "MLP (tuned: (64, 32), \u03b1=0.001, lr=0.01)",
+    "SVM (RBF, C=1)"
+  ],
+  "selection_rule": "Highest validation macro F1 is the leader; models whose paired-bootstrap 95% CI of (leader - model) macro F1 includes 0 are tied; among the leader and tied models, choose the lowest validation inference time.",
+  "best_mlp_grid_settings": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "alpha": 0.001,
+    "learning_rate_init": 0.01
+  },
+  "split_sizes": {
+    "train": 2166,
+    "validation": 722,
+    "test": 723
+  },
+  "test_set_used": false,
+  "versions": {
+    "python": "3.14.6",
+    "sklearn": "1.9.0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6"
+  }
+}
