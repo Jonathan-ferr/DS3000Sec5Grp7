@@ -17,11 +17,11 @@ Dataset: [OpenML 46763](https://www.openml.org/d/46763) (Football Player Positio
 |---|---|---|
 | 1 | 1–9 | Data audit, frozen 60/20/20 stratified split (seed 42), EDA, Logistic Regression / KNN / SVM baselines |
 | 2 | 10–16 | MLP, Random Forest, XGBoost, 32-trial MLP grid search, paired-bootstrap selection rule, checkpoint |
-| 3 | 17–24 | Trivial baselines, k-means check, one controlled comparison, locked finalist, single final test, uncertainty, robustness, failure regime, reproducibility |
+| 3 | 17–21 | Single final test of the locked finalist, uncertainty, robustness, failure regime, reproducibility, conclusions |
 
 ## Files
 
 - `DS3000_Project_Group07_Stage3.ipynb`: the single executed notebook (all stages)
 - `smoke_test.py`: reloads the locked finalist and reproduces its saved test predictions
-- `checkpoints/stage2/`: Stage 2 finalist, config, split indices, comparison tables
-- `checkpoints/stage3/`: locked finalist (`finalist.joblib`), config, validation and test result tables, test predictions
+- `checkpoints/stage2/`: locked finalist (`selected_model.joblib`), config, split indices, comparison tables
+- `checkpoints/stage3/`: final test results, finalist test predictions and test config

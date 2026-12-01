@@ -2,7 +2,8 @@
 
 Run from the repository root:  python smoke_test.py
 Needs: data/football_player_position.csv, checkpoints/stage2/split_indices.json,
-       checkpoints/stage3/finalist.joblib, finalist_config.json, finalist_test_predictions.csv
+       checkpoints/stage2/selected_model.joblib (the finalist locked in Stage 2),
+       checkpoints/stage3/finalist_config.json and finalist_test_predictions.csv
 No model is trained here.
 """
 import json
@@ -19,7 +20,7 @@ sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252, 
 
 config = json.loads((ROOT / "checkpoints/stage3/finalist_config.json").read_text())
 split = json.loads((ROOT / "checkpoints/stage2/split_indices.json").read_text())
-model = joblib.load(ROOT / "checkpoints/stage3/finalist.joblib")
+model = joblib.load(ROOT / "checkpoints/stage2/selected_model.joblib")
 saved = pd.read_csv(ROOT / "checkpoints/stage3/finalist_test_predictions.csv")
 
 # Rebuild the cleaned table exactly as the notebook does (strip names, drop exact duplicates, reset index)
