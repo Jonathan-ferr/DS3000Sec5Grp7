@@ -1,0 +1,30 @@
+{
+  "stage": 3,
+  "finalist": "MLP (tuned: (64, 32), \u03b1=0.001, lr=0.01)",
+  "model_file": "checkpoints\\stage2\\selected_model.joblib",
+  "features": [
+    "Age",
+    "Height",
+    "Matches",
+    "Minutes/Match",
+    "Goals/Match",
+    "Assists/Match",
+    "Yellow Cards/Match",
+    "Red Cards/Match",
+    "Shots/Match",
+    "Pass Success Rate",
+    "Aerials Won"
+  ],
+  "position_order": [
+    "Defender",
+    "Forward",
+    "Goalkeeper",
+    "Midfielder"
+  ],
+  "selection_rule": "Highest validation macro F1 is the leader; models whose paired-bootstrap 95% CI of (leader - model) macro F1 includes 0 are tied; among the leader and tied models, choose the lowest validation inference time.",
+  "test_set_used": true,
+  "test_metrics": {
+    "macro_f1": 0.8412770233549165,
+    "accuracy": 0.8257261410788381
+  }
+}
