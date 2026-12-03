@@ -104,8 +104,8 @@
   "validation_metrics": {
     "macro_f1": 0.8839686281261283,
     "accuracy": 0.8698060941828255,
-    "fit_time_s": 0.6863278999808244,
-    "predict_time_s": 0.006561399961356074,
+    "fit_time_s": 0.1879402999766171,
+    "predict_time_s": 0.002774599939584732,
     "learned_parameters": 2980,
     "stored_training_values": 0
   },
@@ -130,9 +130,9 @@
   },
   "test_set_used": false,
   "versions": {
-    "python": "3.14.6",
-    "sklearn": "1.9.0",
-    "pandas": "3.0.3",
+    "python": "3.11.9",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
     "numpy": "2.4.6"
   }
 }
