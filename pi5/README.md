@@ -22,7 +22,7 @@ In verification mode, the 11 statistics from each row in `reference.csv` go thro
 
 ## 2. Copy the code from Windows to the Pi
 
-Put the Pi and your Windows computer on the same network. In the VS Code PowerShell terminal, open the project root, the folder containing `pi5` and the Stage 3 notebook. Run these two commands in order. The first copies the files and the second opens a terminal on the Pi.
+Put the Pi and your Windows computer on the same network. In the VS Code PowerShell terminal, open the project root, the folder containing `pi5` and the [project notebook](../DS3000_Project_Group07.ipynb). Run these two commands in order. The first copies the files and the second opens a terminal on the Pi.
 
 ```powershell
 scp -r .\pi5 dsstudent@ds3000-pi.local:~/
@@ -47,7 +47,7 @@ The five displayed examples are sampled from the 723 reference rows each run. Th
 scp dsstudent@ds3000-pi.local:~/pi5/pi5-results.txt .
 ```
 
-Use the Pi's actual output for section 19 of the Stage 3 notebook. The deployment evidence covers these rubric items.
+Use the Pi's actual output for section 19 of the project notebook. The deployment evidence covers these rubric items.
 
 | Rubric item | What to show |
 | --- | --- |
