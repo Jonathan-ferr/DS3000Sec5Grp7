@@ -104,8 +104,8 @@
   "validation_metrics": {
     "macro_f1": 0.8839686281261283,
     "accuracy": 0.8698060941828255,
-    "fit_time_s": 0.1879402999766171,
-    "predict_time_s": 0.002774599939584732,
+    "fit_time_s": 0.182125500170514,
+    "predict_time_s": 0.0025823998730629683,
     "learned_parameters": 2980,
     "stored_training_values": 0
   },
