@@ -49,7 +49,7 @@ To rerun the analysis, open the [full project notebook](DS3000_Project_Group07.i
 
 | Team member | GitHub | Main contributions |
 | --- | --- | --- |
-| Elias Coleshill | [@EColeshill8](https://github.com/EColeshill8), [@EcoleshillWE](https://github.com/EcoleshillWE) | Stage 1 notebook implementation, Raspberry Pi 5 model export, and on-device inference verification |
+| Elias Coleshill | [@EColeshill8](https://github.com/EColeshill8), [@EcoleshillWE](https://github.com/EcoleshillWE) | Stage 1 notebook implementation, model sensitivity analysis, Raspberry Pi 5 model export, and on-device inference verification |
 | Jonathan Ferraioli | [@Jonathan-ferr](https://github.com/Jonathan-ferr) | Dataset caching, Stage 2 model comparison setup, and notebook documentation |
 | Owen Gater | [@ogater3-git](https://github.com/ogater3-git) | Initial notebook implementation, stage 3 notebook implementation exploratory data analysis, and baseline evaluation |
 | Trevor Li | [@trevorclli](https://github.com/trevorclli) | MLP tuning and finalist selection, held-out evaluation, and the reproducibility smoke test |
